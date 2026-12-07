@@ -1,0 +1,15 @@
+{
+  "name": "mindmap-notes",
+  "owner": { "name": "Sathish" },
+  "metadata": { "description": "A keyboard-first mind map notes app for Claude.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "mindmap-notes",
+      "source": "./plugins/mindmap-notes",
+      "description": "Set up and use a keyboard-first mind map notes app: many maps, links and backlinks, search, and Ask Claude answers on any note.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["mind map", "notes", "study", "knowledge", "artifact"]
+    }
+  ]
+}
